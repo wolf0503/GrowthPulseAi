@@ -30,8 +30,11 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# env files — keep example, ignore local secrets
+.env*.local
+
+# local lead data store (dev only, not persisted in serverless)
+/data/
 
 # vercel
 .vercel
