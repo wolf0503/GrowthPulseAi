@@ -123,7 +123,7 @@ export default function SocialProof() {
   const { ref: headerRef, inView: headerIn } = useInView();
 
   return (
-    <section id="proof" className="relative py-24 md:py-32 overflow-hidden">
+    <section id="proof" className="relative pt-24 pb-12 md:py-32 overflow-hidden">
       {/* Soft glow */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
         <div className="w-[600px] h-[400px] bg-violet-600/5 rounded-full blur-3xl" />
@@ -168,7 +168,7 @@ export default function SocialProof() {
           <p className="text-xs text-slate-600 uppercase tracking-wider mb-6">
             Fictional company logos — for illustration only
           </p>
-          <div className="flex items-center justify-center gap-10 flex-wrap">
+          <div className="grid grid-cols-3 place-items-center gap-4 sm:flex sm:items-center sm:justify-center sm:gap-10">
             {LOGOS.map((logo) => (
               <div key={logo.name} className="flex items-center gap-2 opacity-40 hover:opacity-70 transition-opacity">
                 <div className="w-6 h-6 rounded" style={{ backgroundColor: logo.color }} />
