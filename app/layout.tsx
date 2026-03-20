@@ -12,6 +12,7 @@ const inter = Inter({
 const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL ?? 'http://localhost:3000'),
   title: 'GrowthPulse AI — Your marketing stack, diagnosed in minutes.',
   description:
     'GrowthPulse AI connects to your CRM, email platform, ad accounts, and analytics to generate an automated diagnostic report scoring performance across 7 growth dimensions. Get your free diagnostic today.',
