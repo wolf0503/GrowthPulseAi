@@ -123,7 +123,7 @@ export default function SocialProof() {
   const { ref: headerRef, inView: headerIn } = useInView();
 
   return (
-    <section id="proof" className="relative pt-24 pb-12 md:py-32 overflow-hidden">
+    <section id="proof" className="relative pt-12 pb-12 md:py-32 overflow-hidden">
       {/* Soft glow */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
         <div className="w-[600px] h-[400px] bg-violet-600/5 rounded-full blur-3xl" />

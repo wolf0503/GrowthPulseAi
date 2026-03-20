@@ -140,7 +140,7 @@ export default function FeaturesSection() {
   const { ref, inView } = useInView();
 
   return (
-    <section id="features" className="relative py-24 md:py-32 overflow-hidden">
+    <section id="features" className="relative pt-24 pb-12 md:py-32 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div
