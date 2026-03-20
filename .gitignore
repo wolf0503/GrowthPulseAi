@@ -39,6 +39,11 @@ yarn-error.log*
 # vercel
 .vercel
 
+# Claude Code internal files (dev tooling, not part of submission)
+CLAUDE.md
+AGENTS.md
+.claude/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

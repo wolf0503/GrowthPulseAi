@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     siteName: 'GrowthPulse AI',
     images: [
       {
-        url: '/og-image.png',
+        url: '/og',
         width: 1200,
         height: 630,
         alt: 'GrowthPulse AI — Marketing Diagnostics Platform',
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     title: 'GrowthPulse AI — Your marketing stack, diagnosed in minutes.',
     description:
       'Stop guessing. Get a 7-dimension marketing diagnostic with a prioritized 90-day action plan.',
-    images: ['/og-image.png'],
+    images: ['/og'],
   },
   robots: {
     index: true,
